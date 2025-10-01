@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="headed-text">Smart Study Planner</h1>
+        <div class="planner">
+            <form id="studyplan">
+                <h2>Add New Study Goal</h2>
+                <div>
+                     <label for="plan-name">Enter the Study Plan</label>
+                    <input type="text" id="plan-name" placeholder="Enter Study Plan" required/>
+                </div>
+                <div>
+                    <label for="due-date">Enter the Due Date</label>
+                    <input type="date" id="due-date" placeholder="Pick a date" required/>
+                </div>
+                <div>
+                    <label for="reminder">Enter the Start Time</label>
+                    <input type="time" id="reminder" placeholder="Pick a time " required/>
+                </div>
+                <button id="add-btn">Add</button>
+            </form>
+        </div>
+    </div>
+        
+    <div class="plans">
+        <h3>The study plans are listed below </h3>
+        <ul id="planContainer"></ul>
+    </div>
+
+    <div id="plan-progress">
+        <h2>Progress</h2>
+        <div id="progress-container">
+            <input type="range" id="progress" min="0" max="100" value="0">
+            <span id="progress-value">0%</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+<footer>
+    <p>&copy; 2025 Smart Study Planner </p>
+</footer>
+</html>

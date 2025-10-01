@@ -1,0 +1,622 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #aae99fd6;
+}
+#headed-text{
+    text-align: center;
+    font-family: Georgia;
+    color: rgb(77, 216, 56);
+    text-transform: uppercase;
+}
+
+.container{
+    width: 60%;
+    top: 30%;
+    left: 50%;
+    background: antiquewhite;
+    border-radius: 10px;
+    min-height: 800px;
+    position: absolute;
+    min-height: 100px;
+    transform: translate(-50%, -50%);
+}
+
+h2{
+    text-align: center;
+    color: #49a74b;
+    font-family: Times;
+    padding: 10px;
+    margin: 5px;
+}
+
+#studyplan{
+    position: relative;
+    padding: 10px 20px;
+}
+
+#studyplan div{
+    display: flex;
+    justify-content: space-between;
+}
+
+label{
+    font-size: 20px;
+    padding-top: 10px;
+    font-family: 'Times New Roman';
+}
+
+#studyplan input{
+    color: #000000;
+    font-weight: 500; 
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-size: 16px;
+    border: solid #ccefc9d6;
+    border-radius: 4px;
+}
+
+#studyplan input:focus{
+    outline: none;
+    border-color: aquamarine;
+}
+
+#studyplan button{
+    position: relative;
+    background-color: rgb(209, 240, 162);
+    border: none;
+    color: rgb(68, 122, 48);
+    cursor: pointer;
+    outline: none;
+    border-radius: 5px;
+    font-family: 'Courier New';
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#studyplan button:hover{
+    background-color:rgb(22, 178, 40);
+    color: azure;
+}
+
+h3, 
+h4{
+    font-family: Georgia;
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.plans{
+    position: relative;
+    border-radius: 10px;
+    background-color: aliceblue;
+    padding: 30px 15px;
+    margin-top: 30%;
+    left: 125px;
+    font-family: Times;
+    justify-content: space-between;
+}
+
+.plans ul{
+    list-style: none;
+    padding: 5px;
+    color: #49a74b;
+}
+
+.plans li{
+    background-color: antiquewhite;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.plans p{
+    padding-bottom: 15px;
+    padding-left: 15px;
+    margin-left: 15px;
+    font-size: 20px;
+}
+
+.plans li.completed{
+    background-color:rgb(179, 212, 181);
+    color: rgb(147, 165, 165);
+    text-decoration: line-through;
+}
+
+.plans .plan-details{
+    flex-grow: 1;
+}
+
+.plans .plan-actions button{
+    background-color: rgb(222, 114, 59);
+    color: #000000;
+    border: none;
+    padding: 15px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.plans .plan-actions button.complete-btn{
+    background-color: azure;
+}
+
+.plans .plan-actions button.delete-btn{
+    color: azure;
+}
+
+.plans .plan-actions button:hover{
+    opacity: 0.8;
+}
+
+#plan-progress{
+    width: 75%;
+    background-color: #ffffff;
+    margin-left: 10%;
+    margin-top: 25px;
+    padding: 15px 40px;
+    padding-bottom: 50px;
+    border-radius: 8px;
+}
+
+#progress-container{
+    display: flex;
+    align-items: center;
+    
+}
+
+#progress-container h2{
+    font-size: 20px;
+    font-family: Georgia;
+}
+#progress input{
+    padding-left: 10px;
+    font-family: Cambria;
+}
+
+#progress{
+    width: 100%;
+}
+
+#progress-value{
+    font-weight: bold;
+    font-family: Courier;
+    font-size: 16px;
+    padding-left: 15px;
+}
+footer{
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #4caf50;
+    color: #ffffff;
+    font-size: 14px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 30px;
+    border-top: 3px solid #49a74b;
+}
+@media screen and (max-width:480px) {
+    .container{
+        flex-direction: column;
+        width: 80%;
+        max-height: 400vh;
+    }
+    #headed-text{
+        margin-top: 20px;
+        text-align: center;
+        font-size: 25px;
+    }
+    h2{
+        font-size: 20px;
+    }
+    .planner{
+        display: flex;
+        flex-direction: column;
+    }
+    h3{
+        font-size: 25px;
+    }
+    .planner label{
+        font-size: 16px;
+        margin-right: 10px;
+    }
+    .planner input{
+        margin-top: 5px;
+        width: 80%;
+        height: 40px;
+        padding: 5px;
+        font-size: 15px;
+    }
+    h4{
+        font-size: 20px;
+    }
+    .plans p{
+        font-size: 16px;
+        padding-bottom: 5px;
+    }
+    #studyplan button{
+        display: flex;
+        justify-content: center;
+        font-weight: 500;
+        font-size: 15px;
+        padding: 10px 10px;
+        width: 40%;
+        height: 40px;
+    }
+    #add-btn{
+        display: block;
+        margin: 0 auto;
+    }
+    .plans{
+        width: 85%;
+        margin-top: 55vh;
+        left: 30px;
+        align-self: center;
+    }
+    .plans .plan-actions button{
+        padding: 8px 15px;
+        margin-top: 15px;
+    }
+    .plans .plan-actions button.complete-btn{
+        margin-left: 20px;
+    }
+    .plans .plan-actions button.delete-btn{
+        float: right;
+        margin-right: 20px;
+    }
+    footer{
+        font-size: 15px;
+    }
+}
+
+@media screen and (min-width:481px) and (max-width:767px) {
+    .container{
+        flex-direction: column;
+        width: 80%;
+        max-height: 400vh;
+    }
+    #headed-text{
+        margin-top: 20px;
+        text-align: center;
+        font-size: 28px;
+    }
+    h2{
+        font-size: 22px;
+    }
+    .planner{
+        display: flex;
+        flex-direction: column;
+    }
+    h3{
+        font-size: 28px;
+    }
+    .planner label{
+        font-size: 18px;
+        margin-right: 10px;
+    }
+    .planner input{
+        margin-top: 5px;
+        width: 50%;
+        height: 40px;
+        padding: 5px;
+        font-size: 15px;
+    }
+    h4{
+        font-size: 30px;
+    }
+    .plans p{
+        font-size: 18px;
+        padding-bottom: 10px;
+    }
+    #studyplan button{
+        display: flex;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 18px;
+        padding: 10px 10px;
+        width: 40%;
+        height: 40px;
+    }
+    #add-btn{
+        display: block;
+        margin: 0 auto;
+    }
+    .plans{
+        width: 88%;
+        margin-top: 55vh;
+        left: 40px;
+        align-self: center;
+    }
+    .plans ul{
+        padding: 15px;
+    }
+    .plans li{
+        padding: 20px;
+        margin-bottom: 18px;
+        border-radius: 5px;
+    }
+    .plans .plan-actions button{
+        padding: 10px 16px;
+        margin-top: 15px;
+        font-size: 15px;
+    }
+    .plans .plan-actions button.complete-btn{
+        margin-left: 22px;
+    }
+    .plans .plan-actions button.delete-btn{
+        float: right;
+        margin-right: 22px;
+    }
+    footer{
+        font-size: 18px;
+    }
+}
+
+@media screen and (min-width:767px) and (max-width:1024px) {
+    .container{
+        flex-direction: column;
+        width: 80%;
+        max-height: 400vh;
+    }
+    #headed-text{
+        margin-top: 20px;
+        text-align: center;
+        font-size: 30px;
+    }
+    h2{
+        font-size: 25px;
+    }
+    .planner{
+        display: flex;
+        flex-direction: column;
+    }
+    h3{
+        font-size: 30px;
+    }
+    .planner label{
+        font-size: 18px;
+        margin-right: 10px;
+        margin-left: 10px;
+    }
+    .planner input{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        width: 60%;
+        height: 40px;
+        padding: 5px;
+        font-size: 15px;
+    }
+    h4{
+        font-size: 30px;
+    }
+    .plans p{
+        font-size: 20px;
+        padding-bottom: 10px;
+    }
+    #studyplan button{
+        display: flex;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 20px;
+        padding: 10px 10px;
+        width: 40%;
+        height: 40px;
+    }
+    #add-btn{
+        display: block;
+        margin: 0 auto;
+    }
+    .plans{
+        width: 88%;
+        margin-top: 55vh;
+        left: 55px;
+        align-self: center;
+    }
+    .plans ul{
+        padding: 20px;
+    }
+    .plans li{
+        padding: 25px;
+        margin-bottom: 20px;
+        border-radius: 6px;
+    }
+    .plans .plan-actions button{
+        padding: 15px 20px;
+        margin-top: 20px;
+        width: 20%;
+    }
+    .plans .plan-actions button.complete-btn{
+        margin-left: 50px;
+    }
+    .plans .plan-actions button.delete-btn{
+        float: right;
+        margin-right: 50px;
+    }
+    footer{
+        font-size: 20px;
+    }
+}
+
+@media screen and (min-width:1025px) and (max-width:1280px) {
+    .container{
+        flex-direction: column;
+        width: 80%;
+        max-height: 400vh;
+    }
+    #headed-text{
+        margin-top: 25px;
+        text-align: center;
+        font-size: 35px;
+    }
+    h2{
+        font-size: 30px;
+    }
+    .planner{
+        display: flex;
+        flex-direction: column;
+    }
+    h3{
+        font-size: 32px;
+    }
+    .planner label{
+        font-size: 20px;
+        margin-right: 10px;
+        margin-left: 30px;
+    }
+    .planner input{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        width: 70%;
+        height: 40px;
+        padding: 5px;
+        font-size: 15px;
+    }
+    h4{
+        font-size: 35px;
+    }
+    .plans p{
+        font-size: 22px;
+        padding-bottom: 12px;
+        padding-left: 30px;
+    }
+    #studyplan button{
+        display: flex;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 20px;
+        padding: 12px 12px;
+        width: 30%;
+        height: 50px;
+    }
+    #add-btn{
+        display: block;
+        margin: 0 auto;
+    }
+    .plans{
+        width: 88%;
+        margin-top: 55vh;
+        left: 65px;
+        align-self: center;
+    }
+    .plans ul{
+        padding: 30px;
+    }
+    .plans li{
+        padding: 30px;
+        margin-bottom: 25px;
+        border-radius: 6px;
+    }
+    .plans .plan-actions button{
+        padding: 18px 22px;
+        margin-top: 20px;
+        font-size: 18px;
+    }
+    .plans .plan-actions button.complete-btn{
+        margin-left: 50px;
+        width: 25%;
+    }
+    .plans .plan-actions button.delete-btn{
+        float: right;
+        margin-right: 50px;
+        width: 25%;
+    }
+    footer{
+        font-size: 22px;
+    }
+}
+
+@media screen and (min-width:1280px) {
+    .container{
+        flex-direction: column;
+        width: 80%;
+        max-height: 400vh;
+    }
+    #headed-text{
+        margin-top: 25px;
+        text-align: center;
+        font-size: 40px;
+    }
+    h2{
+        font-size: 35px;
+    }
+    .planner{
+        display: flex;
+        flex-direction: column;
+    }
+    h3{
+        font-size: 35px;
+    }
+    .planner label{
+        font-size: 25px;
+        margin-right: 10px;
+        margin-left: 30px;
+    }
+    .planner input{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        width: 70%;
+        height: 40px;
+        padding: 5px;
+        font-size: 15px;
+    }
+    h4{
+        font-size: 35px;
+    }
+    .plans p{
+        font-size: 22px;
+        padding-bottom: 12px;
+        padding-left: 30px;
+    }
+    #studyplan button{
+        display: flex;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 25px;
+        padding: 12px 12px;
+        width: 30%;
+        height: 50px;
+    }
+    #add-btn{
+        display: block;
+        margin: 0 auto;
+    }
+    .plans{
+        width: 88%;
+        margin-top: 55vh;
+        left: 75px;
+        align-self: center;
+    }
+    .plans ul{
+        padding: 45px;
+        padding-top: 40px;
+    }
+    .plans li{
+        padding: 30px;
+        margin-bottom: 25px;
+        border-radius: 6px;
+        font-size: 45px;
+    }
+    .plans .plan-actions button{
+        padding: 18px 22px;
+        margin-top: 22px;
+        font-size: 20px;
+    }
+    .plans .plan-actions button.complete-btn{
+        margin-left: 50px;
+        width: 25%;
+    }
+    .plans .plan-actions button.delete-btn{
+        float: right;
+        margin-right: 50px;
+        width: 25%;
+    }
+    footer{
+        font-size: 25px;
+    }
+}
